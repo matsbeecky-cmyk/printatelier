@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JSON Data</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #f9fafb;
+      color: #1f2937;
+    }
+    .json-object {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 8px 0;
+    }
+    .json-property {
+      margin: 8px 0;
+      padding: 4px 0;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .json-property:last-child {
+      border-bottom: none;
+    }
+    .json-key {
+      font-weight: 600;
+      color: #059669;
+      margin-right: 8px;
+    }
+    .json-value {
+      color: #374151;
+    }
+    .json-string {
+      color: #b45309;
+    }
+    .json-number {
+      color: #2563eb;
+    }
+    .json-boolean {
+      color: #7c3aed;
+      font-weight: 600;
+    }
+    .json-null {
+      color: #6b7280;
+      font-style: italic;
+    }
+    .json-empty {
+      color: #9ca3af;
+      font-style: italic;
+    }
+    .json-array {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .json-item {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      padding: 12px;
+      margin: 6px 0;
+    }
+    .json-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .json-table th {
+      background: #f3f4f6;
+      padding: 12px;
+      text-align: left;
+      font-weight: 600;
+      color: #374151;
+      border-bottom: 2px solid #e5e7eb;
+    }
+    .json-table td {
+      padding: 12px;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .json-table tr:hover td {
+      background: #f9fafb;
+    }
+  </style>
+</head>
+<body>
+<div class="json-object">
+  <div class="json-property">
+    <span class="json-key">undefined:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">const ComponentFunction = function() {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View, Platform, StyleSheet } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { ThemeProvider, useTheme } = require(&#039;./theme/ThemeContext&#039;) ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~</span></li>
+      <li class="json-item"><span class="json-string">var SCROLL_EXTRA_PADDING = 16;</span></li>
+      <li class="json-item"><span class="json-string">~~~</span></li>
+      <li class="json-item"><span class="json-string">var FAB_SPACING = 16;</span></li>
+      <li class="json-item"><span class="json-string">~~~</span></li>
+      <li class="json-item"><span class="json-string">return ComponentFunction;</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useStorage, useQuery } = require(&#039;platform-hooks&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const Catalog = React.createContext(null);</span></li>
+      <li class="json-item"><span class="json-string">~~~~</span></li>
+      <li class="json-item"><span class="json-string">function CatalogProvider(props) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CatalogProvider(props) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... nst [config,setConfig,meta] = useStorage(&#039;atelier-catalog-v1&#039;,Empty);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... nst [config,setConfig,meta] = useStorage(&#039;atelier-catalog-v1&#039;,Empty);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">... nst [config,setConfig,meta] = useStorage(&#039;atelier-catalog-v1&#039;,Empty);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CatalogProvider(props) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... nst [config,setConfig,meta] = useStorage(&#039;atelier-catalog-v1&#039;,Empty);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">...  props.articles.filter(a=&gt;!config.hidden.includes(a.id)).map(a=&gt;confi ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... =&gt;!config.hidden.includes(a.id)).map(a=&gt;config.edits[a.id] || a).conc ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... config.hidden.includes(a.id)).map(a=&gt;config.edits[a.id] || a).concat( ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function read(s) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function read(s) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">try { return JSON.parse(s) || {}; } catch { return {}; }</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">try { return JSON.parse(s) || {}; } catch { return {}; }</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">function money(n) { return n == null || !Number.isFinite(Number(n)) ? ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function money(n) { return n == null || !Number.isFinite(Number(n)) ? ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function money(n) { return n == null || !Number.isFinite(Number(n)) ? ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">function paid(o) { return o.details.paid === true || [&#039;paid&#039;,&#039;complet ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function paid(o) { return o.details.paid === true || [&#039;paid&#039;,&#039;complet ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function paid(o) { return o.details.paid === true || [&#039;paid&#039;,&#039;complet ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">function paid(o) { return o.details.paid === true || [&#039;paid&#039;,&#039;complet ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function paid(o) { return o.details.paid === true || [&#039;paid&#039;,&#039;complet ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function status(o) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function status(o) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const catalog = useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... tails.product || catalog.articles.find(a=&gt;a.id===o.article_id) || {};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... tails.product || catalog.articles.find(a=&gt;a.id===o.article_id) || {};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function ref(prefix) { return prefix + &#039;-&#039; + Date.now().toString(36). ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function ref(prefix) { return prefix + &#039;-&#039; + Date.now().toString(36). ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function ref(prefix) { return prefix + &#039;-&#039; + Date.now().toString(36). ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">...  + &#039;-&#039; + Date.now().toString(36).toUpperCase() + Math.random().toStri ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = { CatalogProvider,useCatalog,useLedger,read,money,pa ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,Tx,Field,Choice,Head,confirm } = require(&#039;./ui&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function useDraft(navigation,initial) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function useDraft(navigation,initial) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function useDraft(navigation,initial) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const [draft,setDraft] = React.useState(()=&gt;({...blank,...initial}) ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const [draft,setDraft] = React.useState(()=&gt;({...blank,...initial}) ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">React.useEffect(()=&gt;navigation.addListener(&#039;beforeRemove&#039;,event=&gt;{</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">React.useEffect(()=&gt;navigation.addListener(&#039;beforeRemove&#039;,event=&gt;{</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">React.useEffect(()=&gt;navigation.addListener(&#039;beforeRemove&#039;,event=&gt;{</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">React.useEffect(()=&gt;navigation.addListener(&#039;beforeRemove&#039;,event=&gt;{</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(allow.current || !dirty) return;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const change = (key,value) =&gt; {setDirty(true);setError(&#039;&#039;);setDraft ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const done = ()=&gt;{allow.current=true;setDirty(false);setError(&#039;&#039;);} ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">return {draft,change,error,setError,saving,setSaving,done};</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Contact({id,draft,change,request}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Contact({id,draft,change,request}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Contact({id,draft,change,request}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Contact({id,draft,change,request}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function validate(d) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function validate(d) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!d.buyer.trim()) return &#039;Vul de naam van de besteller in.&#039;;</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!d.buyer.trim()) return &#039;Vul de naam van de besteller in.&#039;;</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return &#039;Vul  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return &#039;Vul  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return &#039;Vul  ...</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return &#039;Vul  ...</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return &#039;Vul  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function validate(d) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!d.recipient.trim()&amp;&amp;d.relation!==&#039;Voor mezelf&#039;) return &#039;Vul de  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!d.recipient.trim()&amp;&amp;d.relation!==&#039;Voor mezelf&#039;) return &#039;Vul de  ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">if(!d.recipient.trim()&amp;&amp;d.relation!==&#039;Voor mezelf&#039;) return &#039;Vul de  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!Number.isInteger(Number(d.quantity))||Number(d.quantity)&lt;1||Num ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... if(!Number.isInteger(Number(d.quantity))||Number(d.quantity)&lt;1||Numbe ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... !Number.isInteger(Number(d.quantity))||Number(d.quantity)&lt;1||Number(d ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... r(d.quantity))||Number(d.quantity)&lt;1||Number(d.quantity)&gt;999) return  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function people(d) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function people(d) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = { useDraft,Contact,validate,people };</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View,Text,ScrollView,TextInput,TouchableOpacity,StatusBar,Sty ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { useSafeAreaInsets } = require(&#039;react-native-safe-area-context ...</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { Ionicons } = require(&#039;@react-native-vector-icons/ionicons&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { LinearGradient } = require(&#039;expo-linear-gradient&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { Image } = require(&#039;expo-image&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const H = require(&#039;expo-haptics&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const R = require(&#039;react-native-reanimated&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const Svg = require(&#039;react-native-svg&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const t = require(&#039;./theme/tokens&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useTheme } = require(&#039;./theme/ThemeContext&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const e = React.createElement;</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const AView = R.default.View;</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const SCROLL_EXTRA_PADDING = 16;</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tx({id,children,size=15,muted,bold,display,color,style,lines ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tx({id,children,size=15,muted,bold,display,color,style,lines ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... tion Tx({id,children,size=15,muted,bold,display,color,style,lines}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... tion Tx({id,children,size=15,muted,bold,display,color,style,lines}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { theme } = useTheme();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">function Icon({id,name,size=24,color=t.textPrimary}) { return e(Ionic ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Icon({id,name,size=24,color=t.textPrimary}) { return e(Ionic ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Icon({id,name,size=24,color=t.textPrimary}) { return e(Ionic ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Icon({id,name,size=24,color=t.textPrimary}) { return e(Ionic ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... n({id,name,size=24,color=t.textPrimary}) { return e(Ionicons,{compone ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Touch({id,onPress,children,style,disabled,label}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Touch({id,onPress,children,style,disabled,label}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Touch({id,onPress,children,style,disabled,label}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Touch({id,onPress,children,style,disabled,label}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CTA({id,label,onPress,icon,soft,disabled}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CTA({id,label,onPress,icon,soft,disabled}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CTA({id,label,onPress,icon,soft,disabled}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function CTA({id,label,onPress,icon,soft,disabled}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function IconButton({id,name,onPress,label,disabled,raised}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function IconButton({id,name,onPress,label,disabled,raised}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function IconButton({id,name,onPress,label,disabled,raised}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function IconButton({id,name,onPress,label,disabled,raised}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Photo({id,uri,height,width=&#039;100%&#039;,radius,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Photo({id,uri,height,width=&#039;100%&#039;,radius,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Photo({id,uri,height,width=&#039;100%&#039;,radius,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Photo({id,uri,height,width=&#039;100%&#039;,radius,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Pill({id,label,bright,good,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Pill({id,label,bright,good,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Pill({id,label,bright,good,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Pill({id,label,bright,good,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~</span></li>
+      <li class="json-item"><span class="json-string">function Enter({id,index=0,children,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Enter({id,index=0,children,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Enter({id,index=0,children,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Enter({id,index=0,children,style}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Mark({id,width=108,height=24,ambient=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Mark({id,width=108,height=24,ambient=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Mark({id,width=108,height=24,ambient=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Mark({id,width=108,height=24,ambient=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">React.useEffect(()=&gt;{</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(!ambient) return;</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Texture({id,height=270}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Texture({id,height=270}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Texture({id,height=270}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Texture({id,height=270}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">e(Svg.Defs</span></li>
+          <li class="json-item"><span class="json-null">null</span></li>
+          <li class="json-item"><span class="json-string"></span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Frame({id,title,titleSize=44,subtitle,back,backIcon,tab,foot ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Frame({id,title,titleSize=44,subtitle,back,backIcon,tab,foot ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... k,backIcon,tab,footer,pattern=true,children,form,headerEnd,gap=16}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... k,backIcon,tab,footer,pattern=true,children,form,headerEnd,gap=16}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const insets = useSafeAreaInsets();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {height} = useWindowDimensions();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {theme} = useTheme();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const base = (Platform.OS===&#039;web&#039; &amp;&amp; typeof window!==&#039;undefined&#039; &amp;&amp; ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... base = (Platform.OS===&#039;web&#039; &amp;&amp; typeof window!==&#039;undefined&#039; &amp;&amp; window. ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... indow!==&#039;undefined&#039; &amp;&amp; window.__thunkablePhoneFrameHeight) || height;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">function Head({id,label,meta}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Head({id,label,meta}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Head({id,label,meta}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Head({id,label,meta}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Field({id,label,value,onChange,type=&#039;text&#039;,placeholder,multi ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Field({id,label,value,onChange,type=&#039;text&#039;,placeholder,multi ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... ield({id,label,value,onChange,type=&#039;text&#039;,placeholder,multi=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... ield({id,label,value,onChange,type=&#039;text&#039;,placeholder,multi=false}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Choice({id,label,values,value,onChange}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Choice({id,label,values,value,onChange}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Choice({id,label,values,value,onChange}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Choice({id,label,values,value,onChange}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const toggle = () =&gt; {H.selectionAsync();LayoutAnimation.configureN ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const toggle = () =&gt; {H.selectionAsync();LayoutAnimation.configureN ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function DetailLine({id,label,value}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function DetailLine({id,label,value}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function DetailLine({id,label,value}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function DetailLine({id,label,value}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function confirm(message,action) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function confirm(message,action) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function confirm(message,action) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(Platform.OS===&#039;web&#039;){if(window.confirm(message))action();}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(Platform.OS===&#039;web&#039;){if(window.confirm(message))action();}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function notice(message) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function notice(message) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">if(Platform.OS===&#039;web&#039;) window.alert(message);else Alert.alert(&#039;Pri ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">... &#039;web&#039;) window.alert(message);else Alert.alert(&#039;Printatelier&#039;</span></li>
+          <li class="json-item"><span class="json-string">message) ...</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">... web&#039;) window.alert(message);else Alert.alert(&#039;Printatelier&#039;</span></li>
+          <li class="json-item"><span class="json-string">message);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~~~~~~~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">... &#039;web&#039;) window.alert(message);else Alert.alert(&#039;Printatelier&#039;</span></li>
+          <li class="json-item"><span class="json-string">message) ...</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function notice(message) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">... web&#039;) window.alert(message);else Alert.alert(&#039;Printatelier&#039;</span></li>
+          <li class="json-item"><span class="json-string">message);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = { e,S,t,Tx,Icon,Touch,CTA,IconButton,Photo,Pill,Ente ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,money,status,paid } = require(&#039;../data&#039;) ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Head,Photo,Touch,CTA,Icon,Mark,Pill,Enter } =  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tile({item,open,index,feature}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tile({item,open,index,feature}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tile({item,open,index,feature}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function Tile({item,open,index,feature}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const {articles,config,setConfig,meta} = useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {articles,config,setConfig,meta} = useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {rows,orders} = useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {rows,orders} = useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const recent = rows.filter(r=&gt;!r.request).find(paid)||rows.find(r=&gt; ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function Discover({navigation}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const recent = rows.filter(r=&gt;!r.request).find(paid)||rows.find(r=&gt; ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const recent = rows.filter(r=&gt;!r.request).find(paid)||rows.find(r=&gt; ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { BlurView } = require(&#039;expo-blur&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,pick,money } = require(&#039;../data&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Photo,CTA,Mark } = require(&#039;../ui&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function Model({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {articles} = useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const params=route?.params||{};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const params=route?.params||{};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">const item=pick(articles</span></li>
+          <li class="json-item"><span class="json-string">params.id);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,pick,paid,money,status } = require(&#039;../d ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Tx,Frame,CTA,Head,Mark,Pill,Icon,Enter } = require(&#039;../ ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { ProductStrip,People,Management,useDelete } = require(&#039;../ledg ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function Order({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {config}=useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const active=row&amp;&amp;paid(row);</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};onst React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useMutation } = require(&#039;platform-hooks&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const R = require(&#039;react-native-reanimated&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,pick,money,ref } = require(&#039;../data&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { useDraft,Contact,validate,people } = require(&#039;../forms&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Photo,CTA,IconButton,Enter,ErrorText,H } = req ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function OrderForm({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const params=route?.params||{};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const params=route?.params||{};</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const {articles}=useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">const item=existing?.product||pick(articles</span></li>
+          <li class="json-item"><span class="json-string">params.id);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">const item=existing?.product||pick(articles</span></li>
+          <li class="json-item"><span class="json-string">params.id);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><ul class="json-array">
+          <li class="json-item"><span class="json-string">const state=useDraft(navigation</span></li>
+          <li class="json-item"><span class="json-string">existing?.details);</span></li>
+        </ul></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">async function save(){</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,money,paid,status } = require(&#039;../data&#039;) ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Head,Touch,Photo,CTA,Mark,Pill,Icon,Enter } =  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { LedgerRows,useDelete } = require(&#039;../ledger-ui&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {articles}=useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const open=rows.filter(r=&gt;r.status===&#039;payment_requested&#039;&amp;&amp;!paid(r)) ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const other=rows.filter(r=&gt;!open.includes(r)&amp;&amp;!history.includes(r)) ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View,Linking } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const Clipboard = require(&#039;expo-clipboard&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useLedger,pick,money,paid,url } = require(&#039;../data&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,CTA,Photo,Texture,Pill,Head,DetailLine,notice  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function Payment({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">... er.rows.find(r=&gt;!r.request&amp;&amp;r.status===&#039;payment_requested&#039;)||ledger.r ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const info=row?.payment_information?.trim()||&#039;&#039;;</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const info=row?.payment_information?.trim()||&#039;&#039;;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const info=row?.payment_information?.trim()||&#039;&#039;;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const settled=row&amp;&amp;paid(row);</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">async function action(){</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}catch{notice(&#039;De betaalinformatie kon niet worden geopend of gek ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View,Linking } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,pick,money,paid,status,url } = require(&#039; ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Photo,Touch,Icon,CTA,Texture,Pill,DetailLine,n ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { Management,useDelete } = require(&#039;../ledger-ui&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function Request({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {config}=useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const count=row?.details.quantity||row?.note.quantity||1;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const count=row?.details.quantity||row?.note.quantity||1;</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const count=row?.details.quantity||row?.note.quantity||1;</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useMutation } = require(&#039;platform-hooks&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useLedger,pick,url,ref } = require(&#039;../data&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { useDraft,Contact,validate,people } = require(&#039;../forms&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,Field,Choice,CTA,Mark,Photo,ErrorText,H } = re ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function modelName(link) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function modelName(link) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const slug = link.split(/[?#]/)[0].split(&#039;/&#039;).filter(Boolean).pop() ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">function modelName(link) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... const slug = link.split(/[?#]/)[0].split(&#039;/&#039;).filter(Boolean).pop()?. ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">...  slug = link.split(/[?#]/)[0].split(&#039;/&#039;).filter(Boolean).pop()?.repla ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... [?#]/)[0].split(&#039;/&#039;).filter(Boolean).pop()?.replace(/^\d+-?/,&#039;&#039;).repl ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... lit(&#039;/&#039;).filter(Boolean).pop()?.replace(/^\d+-?/,&#039;&#039;).replace(/[-_]+/g ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">... &#039;).filter(Boolean).pop()?.replace(/^\d+-?/,&#039;&#039;).replace(/[-_]+/g,&#039; &#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">return slug&amp;&amp;slug.length&gt;1&amp;&amp;!slug.includes(&#039;.&#039;) ? slug.charAt(0).to ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">return slug&amp;&amp;slug.length&gt;1&amp;&amp;!slug.includes(&#039;.&#039;) ? slug.charAt(0).to ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">}</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = function RequestForm({navigation,route}) {</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~~~~~~~~~~~~~~~~~~~~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">};const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { View } = require(&#039;react-native&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">const { useCatalog,useLedger,money,paid } = require(&#039;../data&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { e,S,t,Frame,Tx,CTA,Photo,Pill,Head,Mark,Enter } = require(&#039;.. ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const { LedgerRows,useDelete } = require(&#039;../ledger-ui&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ledger=useLedger();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const {example}=useCatalog();</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const due=rows.filter(r=&gt;r.status===&#039;payment_requested&#039;&amp;&amp;!paid(r));</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const review=rows.filter(r=&gt;r.status===&#039;pending&#039;||r.status===&#039;proce ...</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">const others=rows.filter(r=&gt;!due.includes(r)&amp;&amp;!review.includes(r));</span></li>
+      <li class="json-item"><span class="json-string">~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">};const React = require(&#039;react&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const t = require(&#039;./tokens&#039;);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const ThemeContext = React.createContext(value);</span></li>
+      <li class="json-item"><span class="json-string">~~~~~</span></li>
+      <li class="json-item"><span class="json-string">... on(props) { return React.createElement(ThemeContext.Provider,{value}, ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">const useTheme = function() { return React.useContext(ThemeContext);  ...</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+      <li class="json-item"><span class="json-string">module.exports = { ThemeContext, ThemeProvider, useTheme };</span></li>
+      <li class="json-item"><span class="json-string">~</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">// @section:</span>
+    <span class="json-value"><span class="json-string">navigation-setup @depends</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">var TAB_MENU_HEIGHT = Platform.OS === &#039;web&#039; ? 56:</span>
+    <span class="json-value"><span class="json-string">49;</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">CategoryInfo:</span>
+    <span class="json-value"><span class="json-string">ParserError</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">FullyQualifiedErrorId:</span>
+    <span class="json-value"><span class="json-string">MissingArgument</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const Empty = { additions:</span>
+    <span class="json-value"><span class="json-string">[], edits</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return React.createElement(Catalog.Provider,{value:</span>
+    <span class="json-value"><span class="json-string">{articles,config ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... return React.createElement(Catalog.Provider,{value:</span>
+    <span class="json-value"><span class="json-string">{articles,config,s ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... etaald&#039;, completed:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Print klaar&#039;</span></li>
+      <li class="json-item"><span class="json-string">cancelled</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... completed:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Print klaar&#039;</span></li>
+      <li class="json-item"><span class="json-string">cancelled</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... pleted:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Print klaar&#039;</span></li>
+      <li class="json-item"><span class="json-string">cancelled</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... d:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Print klaar&#039;</span></li>
+      <li class="json-item"><span class="json-string">cancelled</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">function url(s) { return typeof s === &#039;string&#039; &amp;&amp; /^https?:</span>
+    <span class="json-value"><span class="json-string">\/\/[a-z0- ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... n typeof s === &#039;string&#039; &amp;&amp; /^https?:</span>
+    <span class="json-value"><span class="json-string">\/\/[a-z0-9.-]+\.[a-z]{2,}(?</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... /[a-z0-9.-]+\.[a-z]{2,}(?:</span>
+    <span class="json-value"><span class="json-string"></span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const product = request ? { article_name:</span>
+    <span class="json-value"><span class="json-string">note.title || &#039;Modelaanv ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... uct = request ? { article_name:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">note.title || &#039;Modelaanvraag&#039;</span></li>
+      <li class="json-item"><span class="json-string">image_u ...</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... icle_name:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">note.title || &#039;Modelaanvraag&#039;</span></li>
+      <li class="json-item"><span class="json-string">image_url</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...  &#039;Modelaanvraag&#039;, image_url:</span>
+    <span class="json-value"><span class="json-string">note.image }</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return {...o, details, request, model, note, product, ref:</span>
+    <span class="json-value"><span class="json-string">details ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... o, details, request, model, note, product, ref:</span>
+    <span class="json-value"><span class="json-string">details.ref || (reques ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">function pick(rows,id) { return id ? rows.find(r=&gt;r.id===id):</span>
+    <span class="json-value"><span class="json-string">rows[0 ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const blank = { buyer:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;&#039;</span></li>
+      <li class="json-item"><span class="json-string">email</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ey,value) =&gt; {setDirty(true);setError(&#039;&#039;);setDraft(d=&gt;({...d,[key]:</span>
+    <span class="json-value"><span class="json-string">va ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;request-person-copy-&#039;+key</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Head,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-showcase-head&#039;</span></li>
+      <li class="json-item"><span class="json-string">label</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return { buyer:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">d.buyer.trim()</span></li>
+      <li class="json-item"><span class="json-string">email</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... buyer.trim(),email:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">d.email.trim()</span></li>
+      <li class="json-item"><span class="json-string">recipient</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... er.trim(),email:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">d.email.trim()</span></li>
+      <li class="json-item"><span class="json-string">recipient</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... il:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">d.email.trim()</span></li>
+      <li class="json-item"><span class="json-string">recipient</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const TAB_MENU_HEIGHT = Platform.OS === &#039;web&#039; ? 56:</span>
+    <span class="json-value"><span class="json-string">49;</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">root:</span>
+    <span class="json-value"><span class="json-string">{flex</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">row:</span>
+    <span class="json-value"><span class="json-string">{flexDirection</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">split:</span>
+    <span class="json-value"><span class="json-string">{flexDirection</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">copy:</span>
+    <span class="json-value"><span class="json-string">{flex</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">touch:</span>
+    <span class="json-value"><span class="json-string">{minHeight</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">iconButton:</span>
+    <span class="json-value"><span class="json-string">{width</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">button:</span>
+    <span class="json-value"><span class="json-string">{minHeight</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">card:</span>
+    <span class="json-value"><span class="json-string">{backgroundColor</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... dowColor:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">t.shadowColor</span></li>
+      <li class="json-item"><span class="json-string">shadowRadius</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">line:</span>
+    <span class="json-value"><span class="json-string">{minHeight</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const heights = {12:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-number">17</span></li>
+      <li class="json-item"><span class="json-number">19</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(Text,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">numberOfLines</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... t,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">numberOfLines</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ines:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">lines</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... 24,color=t.textPrimary}) { return e(Ionicons,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">name</span></li>
+      <li class="json-item"><span class="json-string">siz ...</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(TouchableOpacity,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">accessibilityRole</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const content = [icon?e(Icon,{key:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;icon&#039;</span></li>
+      <li class="json-item"><span class="json-string">id</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;request-detail&#039;</span></li>
+      <li class="json-item"><span class="json-string">title</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... +&#039;-icon&#039;,name:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">icon</span></li>
+      <li class="json-item"><span class="json-string">size</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(Touch,{id,disabled,onPress:</span>
+    <span class="json-value"><span class="json-string">()=&gt;{H.impactAsync(H.ImpactFeed ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(Touch,{id,onPress,label,disabled,style:</span>
+    <span class="json-value"><span class="json-string">[S.iconButton,raise ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... Touch,{id,onPress,label,disabled,style:</span>
+    <span class="json-value"><span class="json-string">[S.iconButton,raised&amp;&amp;{backgro ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... yle:</span>
+    <span class="json-value"><span class="json-string">[S.iconButton,raised&amp;&amp;{backgroundColor</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... le:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Aanvraag&#039;</span></li>
+      <li class="json-item"><span class="json-string">titleSize</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... nButton,raised&amp;&amp;{backgroundColor:</span>
+    <span class="json-value"><span class="json-string">t.surfaceAltColor}]},e(Icon,{id</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return uri ? e(Image,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">source</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... source:</span>
+    <span class="json-value"><span class="json-string">{uri},contentFit</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">:</span>
+    <span class="json-value"><span class="json-string">e(View,{componentId</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... tId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... id,style:</span>
+    <span class="json-value"><span class="json-string">[S.line,S.split,{minHeight</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(AView,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">entering</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ew,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;request-detail-people&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... delay(Math.min(index,8)*40),layout:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">R.LinearTransition</span></li>
+      <li class="json-item"><span class="json-string">style}</span></li>
+      <li class="json-item"><span class="json-string">children ...</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ed.loop(Animated.sequence([Animated.timing(glow,{toValue:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-number">0.65</span></li>
+      <li class="json-item"><span class="json-string">duration ...</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... timing(glow,{toValue:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-number">0.65</span></li>
+      <li class="json-item"><span class="json-string">duration</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... iming(glow,{toValue:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-number">0.65</span></li>
+      <li class="json-item"><span class="json-string">duration</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... alue:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-number">0.65</span></li>
+      <li class="json-item"><span class="json-string">duration</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(Animated.View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Svg.default,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-svg&#039;</span></li>
+      <li class="json-item"><span class="json-string">width</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Svg.Path,{d:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;M14 6H87M23 13H83M22 19H79&#039;</span></li>
+      <li class="json-item"><span class="json-string">fill</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... .Path,{d:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;M14 7H87C94 7 94 14 87 14H22C15 14 15 20 22 20H79&#039;</span></li>
+      <li class="json-item"><span class="json-string">fill</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... mponentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">pointerEvents</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-request-band&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Tx,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-name&#039;</span></li>
+      <li class="json-item"><span class="json-string">size</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...  e(Tx,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-label&#039;</span></li>
+      <li class="json-item"><span class="json-string">size</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const keyboardType = ({email:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;email-address&#039;</span></li>
+      <li class="json-item"><span class="json-string">url</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... -address&#039;,url:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;url&#039;</span></li>
+      <li class="json-item"><span class="json-string">integer</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... &#039;,url:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;url&#039;</span></li>
+      <li class="json-item"><span class="json-string">integer</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... rl:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;url&#039;</span></li>
+      <li class="json-item"><span class="json-string">integer</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ,{minHeight:</span>
+    <span class="json-value"><span class="json-string">48}]},e(Tx,{id</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... },e(Tx,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-key&#039;</span></li>
+      <li class="json-item"><span class="json-string">muted</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">else Alert.alert(&#039;Bevestigen&#039;,message,[{text:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Annuleren&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">function ErrorText({id,error}){return error?e(Tx,{id,color:</span>
+    <span class="json-value"><span class="json-string">t.primaryC ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const copy=e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-copy&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... y=e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">id+&#039;-copy&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... +&#039;-name&#039;,size:</span>
+    <span class="json-value"><span class="json-string">feature?23</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const open = item=&gt;navigation.push(&#039;Model&#039;,{id:</span>
+    <span class="json-value"><span class="json-string">item.id});</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const changeMode = async()=&gt;{try{await setConfig(c=&gt;({...c,manage:</span>
+    <span class="json-value"><span class="json-string">! ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const activity=e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-activity&#039;</span></li>
+      <li class="json-item"><span class="json-string">key</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">recent?e(Touch,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-latest&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ?e(Touch,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-latest&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Photo,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-latest-photo&#039;</span></li>
+      <li class="json-item"><span class="json-string">uri</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">return e(Frame,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;requests&#039;</span></li>
+      <li class="json-item"><span class="json-string">title</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">articles.length?e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-grid&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-grid&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Tile,{item:</span>
+    <span class="json-value"><span class="json-string">articles[0],index</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... oundColor:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">t.accentSoftColor</span></li>
+      <li class="json-item"><span class="json-string">justifyContent</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... or,justifyContent:</span>
+    <span class="json-value"><span class="json-string">&#039;center&#039;}},e(Mark,{id</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">e(Touch,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-request&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...    e(Touch,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-request&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">meta.ready?e(CTA,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;discover-manage&#039;</span></li>
+      <li class="json-item"><span class="json-string">label</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... Beheer sluiten&#039;:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Atelierbeheer&#039;</span></li>
+      <li class="json-item"><span class="json-string">soft</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...  return e(Frame,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;model&#039;</span></li>
+      <li class="json-item"><span class="json-string">title</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... model&#039;,title:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Model&#039;</span></li>
+      <li class="json-item"><span class="json-string">titleSize</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">footer:</span>
+    <span class="json-value"><span class="json-string">row&amp;&amp;!settled&amp;&amp;info&amp;&amp;row.status===&#039;payment_requested&#039;?e(CT ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const goPay=()=&gt;navigation.push(&#039;Betalen&#039;,{id:</span>
+    <span class="json-value"><span class="json-string">row.id});</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... rder-detail&#039;,title:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Bestelling&#039;</span></li>
+      <li class="json-item"><span class="json-string">titleSize</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... estelling&#039;,titleSize:</span>
+    <span class="json-value"><span class="json-string">active?20</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">headerEnd:</span>
+    <span class="json-value"><span class="json-string">active?e(Pill,{id</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const existing=params.editOrder?pick(ledger.rows,params.editOrder):</span>
+    <span class="json-value"><span class="json-string">...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">!rows.length?e(View,{componentId:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;orders-empty&#039;</span></li>
+      <li class="json-item"><span class="json-string">style</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const row=id?pick(ledger.rows,id):</span>
+    <span class="json-value"><span class="json-string">ledger.rows.find(r=&gt;!r.request&amp;&amp;r ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">...  row=id?pick(ledger.rows,id):</span>
+    <span class="json-value"><span class="json-string">ledger.rows.find(r=&gt;!r.request&amp;&amp;r.status ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ame,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;payment&#039;</span></li>
+      <li class="json-item"><span class="json-string">title</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... &amp;row.status===&#039;payment_requested&#039;?e(CTA,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;payment-action&#039;</span></li>
+      <li class="json-item"><span class="json-string">label</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">!row?e(Tx,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;payment-empty&#039;</span></li>
+      <li class="json-item"><span class="json-string">muted</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">[&#039;buyer&#039;,&#039;recipient&#039;].map((key,i)=&gt;e(View,{key,componentId:</span>
+    <span class="json-value"><span class="json-string">&#039;r ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">!due&amp;&amp;row.details[key+&#039;Image&#039;]?e(Photo,{id:</span>
+    <span class="json-value"><span class="json-string">&#039;request-person- ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... details[key+&#039;Image&#039;]?e(Photo,{id:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;request-person-photo-&#039;+key</span></li>
+      <li class="json-item"><span class="json-string">uri</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const state=useDraft(navigation,row?{...row.details,color:</span>
+    <span class="json-value"><span class="json-string">row.note. ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... seDraft(navigation,row?{...row.details,color:</span>
+    <span class="json-value"><span class="json-string">row.note.color||&#039;Terraco ...</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ation,row?{...row.details,color:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">row.note.color||&#039;Terracotta&#039;</span></li>
+      <li class="json-item"><span class="json-string">link</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... ,color:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">row.note.color||&#039;Terracotta&#039;</span></li>
+      <li class="json-item"><span class="json-string">link</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... olor:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">row.note.color||&#039;Terracotta&#039;</span></li>
+      <li class="json-item"><span class="json-string">link</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... or:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">row.note.color||&#039;Terracotta&#039;</span></li>
+      <li class="json-item"><span class="json-string">link</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const start=()=&gt;navigation.push(&#039;Model aanvragen&#039;,{id:</span>
+    <span class="json-value"><span class="json-string">null});</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... &#039;,title:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-string">&#039;Aanvragen&#039;</span></li>
+      <li class="json-item"><span class="json-string">tab</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... b:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-boolean">true</span></li>
+      <li class="json-item"><span class="json-string">gap</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const theme = { colors:</span>
+    <span class="json-value"><span class="json-string">{ primary</span></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">const value = { theme, darkMode:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-boolean">false</span></li>
+      <li class="json-item"><span class="json-string">toggleDarkMode</span></li>
+    </ul></span>
+  </div>
+  <div class="json-property">
+    <span class="json-key">... nst value = { theme, darkMode:</span>
+    <span class="json-value"><ul class="json-array">
+      <li class="json-item"><span class="json-boolean">false</span></li>
+      <li class="json-item"><span class="json-string">toggleDarkMode</span></li>
+    </ul></span>
+  </div>
+</div>
+</body>
+</html>
